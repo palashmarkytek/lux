@@ -1,0 +1,9 @@
+.elfinder-toolbar .elfinder-button .elfinder-button-icon {
+    font-size: 32px; /* Adjust this value as needed */
+    width: 32px;
+    height: 32px;
+}
+
+.elfinder-toolbar .elfinder-button span.elfinder-button-icon {
+    font-size: 32px; /* Adjust this value as needed */
+}
